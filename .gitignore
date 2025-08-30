@@ -1,0 +1,36 @@
+# Pastas de banco de dados, compilação e simulação geradas pelo Quartus
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+
+# Arquivos de backup do Quartus
+*.bak
+*.qws
+
+# Relatórios e arquivos temporários de compilação
+*.cmp
+*.eq*
+*.lpc
+*.hdb
+*.html
+*.rpt
+*.vht
+*.sof
+*.pof
+
+# Arquivos de Block Diagram/Schematic
+*.bdf
+*.bsf
+
+# Arquivos de imagem de design (gerados)
+*.jpg
+*.png
+*.tif
+
+# Outros arquivos temporários e logs
+c5_pin_model_dump.txt
+*.log
+*.htm
+*~
